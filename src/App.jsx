@@ -3,6 +3,8 @@ import heroImg from "./assets/hero.png";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
 import "./App.css";
+// task-BONUS
+import Workercard from "./component/Workercard";
 
 // task-2
 const Myname = "Sofii";
@@ -41,6 +43,8 @@ function App() {
           ))}
         </ul>
       </div>
+      <h2>BONUS</h2>
+      <Workercard />
     </>
   );
 }
